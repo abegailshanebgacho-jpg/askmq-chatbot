@@ -2,11 +2,20 @@ from flask import Flask, render_template, request, jsonify
 from google.cloud import dialogflow_v2 as dialogflow
 import os
 import uuid
+import tempfile
 
 app = Flask(__name__)
 
 # Connect credentials file
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "credentials.json"
+import tempfile
+
+credentials_json = os.getenv("GOOGLE_APPLICATION_CREDENTIALS_JSON")
+
+with tempfile.NamedTemporaryFile(mode="w", delete=False) as temp_file:
+    temp_file.write(credentials_json)
+    temp_path = temp_file.name
+
+os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = temp_path
 
 # Project ID
 PROJECT_ID = "askmq-496214"
