@@ -1,0 +1,5 @@
+flask
+gunicorn
+google-cloud-dialogflow
+google-auth
+requests

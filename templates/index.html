@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AskMQ AI Chatbot</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="chat-wrapper">
+
+        <div class="chat-header">
+            <div class="header-left">
+                <div class="bot-avatar">
+                    🤖
+                </div>
+
+                <div>
+                    <h2>AskMQ AI Assistant</h2>
+                    <p>Guimaras State University</p>
+                </div>
+            </div>
+            <button class="dark-btn" onclick="toggleDarkMode()">
+    🌙
+</button>
+
+        </div>
+
+        <div id="chatbox"></div>
+
+        <div id="typing" class="typing-area">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type your message here...">
+
+            <button onclick="sendMessage()">
+            ➤
+        </button>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
